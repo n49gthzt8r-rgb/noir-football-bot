@@ -16,7 +16,7 @@ from telegram.ext import (
 )
 
 # AYARLAR
-TOKEN = os.environ["BOT_TOKEN"]
+TOKEN = os.environ["9256647797:AAH7Ma0FxlVtfpfxzuVUgIUF0EeQIS2xfO0"]
 CHANNEL = "NoirProductionx"
 
 PLAYER, MATCH = range(2)
